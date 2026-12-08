@@ -1,0 +1,16 @@
+# BuildMate project rules (for Cursor)
+- Python 3.10+, Windows. Keep code simple and readable; the author is a student.
+- Stack: requests, BeautifulSoup, pandas for scraping (scraping.ipynb); Streamlit for the app (app.py).
+- Retailers are fixed: UTech, TGNM Systems, CorePC, x86, Hitech. Never add or replace retailers.
+- Never invent selectors, APIs, URLs or product data. Inspect real HTML first.
+- Never overwrite a good CSV in data/ with an empty or much smaller scrape.
+- Dataset columns: store, product_id, name, original_category, standard_category, price,
+  currency, brand, product_url, image_url, availability, last_updated.
+- Never claim PC part compatibility unless it is checked from parsed specs.
+- UI: dark theme (#0f1115 background), electric blue #2f80ff, purple #8a5cf6, reusable HTML helper functions.
+
+# 3D viewer (assets/)
+- assets/viewer.js builds the PC + desk scene with three.js r128 (local copy in assets/, no CDN). assets/viewer.html is the shell (toolbar, info card).
+- app.py embeds them with viewer_html() and shows them via st.iframe (falls back to components.html on older Streamlit).
+- Shapes are procedural approximations chosen from product NAMES (GPU size/fans, AIO 240/280/360, RAM stick count, monitor inches, white vs black parts). Never present them as exact product models.
+- After editing viewer.js run: node --check assets/viewer.js

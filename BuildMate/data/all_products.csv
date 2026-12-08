@@ -1,0 +1,117 @@
+﻿store,product_id,name,original_category,standard_category,price,currency,brand,product_url,image_url,availability,last_updated,source
+UTech,32614,AMD Ryzen5 7500F,Компьютерын эд анги > CPU,CPU,450000,MNT,AMD,https://utech.mn/product/amd-ryzen5-7500f,,In stock,2026-12-08,seed
+UTech,32620,AMD Ryzen5 9600X,Компьютерын эд анги > CPU,CPU,630000,MNT,AMD,https://utech.mn/product/amd-ryzen5-9600x,,In stock,2026-12-08,seed
+UTech,32626,AMD Ryzen7 7800X3D,Компьютерын эд анги > CPU,CPU,1000000,MNT,AMD,https://utech.mn/product/amd-ryzen7-7800x3d,,In stock,2026-12-08,seed
+UTech,32630,AMD Ryzen7 9800X3D,Компьютерын эд анги > CPU,CPU,1550000,MNT,AMD,https://utech.mn/product/amd-ryzen7-9800x3d,,In stock,2026-12-08,seed
+UTech,29232,Intel Core i5-12400 2.5GHz,Компьютерын эд анги > CPU,CPU,650000,MNT,Intel,https://utech.mn/product/intel-core-i5-12400-12th-gen-cpu,,In stock,2026-12-08,seed
+UTech,30953,Intel Core i5-12400F,Компьютерын эд анги > CPU,CPU,540000,MNT,Intel,https://utech.mn/product/intel-core-i5-12400f-processor,,In stock,2026-12-08,seed
+UTech,29187,Intel Core i5-14400F 4.7GHz,Компьютерын эд анги > CPU,CPU,550000,MNT,Intel,https://utech.mn/product/intel-core-i5-14400f-4-7ghz,,In stock,2026-12-08,seed
+UTech,29199,Intel Core i5-6500 3.2GHz,Компьютерын эд анги > CPU,CPU,180000,MNT,Intel,https://utech.mn/product/intel-core-i5-6500-cpu,,In stock,2026-12-08,seed
+UTech,30977,Intel Core i7-12700KF Desktop Processor,Компьютерын эд анги > CPU,CPU,920000,MNT,Intel,https://utech.mn/product/intel-core-i7-12700k-desktop-processor,,In stock,2026-12-08,seed
+UTech,30963,Intel Core i7-14700KF 5.6GHz,Компьютерын эд анги > CPU,CPU,1320000,MNT,Intel,https://utech.mn/product/intel-core-i7-14700kf-5-6ghz-2,,In stock,2026-12-08,seed
+UTech,30947,Intel Core i9-11900KF,Компьютерын эд анги > CPU,CPU,750000,MNT,Intel,https://utech.mn/product/intel-core-i9-11900k-desktop-processor,,In stock,2026-12-08,seed
+UTech,29276,Intel Core i9-14900KF 6.0GHz,Компьютерын эд анги > CPU,CPU,1650000,MNT,Intel,https://utech.mn/product/intel-core-i9-14900kf-6-0ghz,,In stock,2026-12-08,seed
+UTech,29191,Intel Core Ultra 7 265K,Компьютерын эд анги > CPU,CPU,1100000,MNT,Intel,https://utech.mn/product/intel-core-ultra-7-265k,,In stock,2026-12-08,seed
+UTech,29195,Intel Core Ultra 9 285K,Компьютерын эд анги > CPU,CPU,2100000,MNT,Intel,https://utech.mn/product/intel-core-ultra-9-285k,,In stock,2026-12-08,seed
+UTech,,Intel Core i5-10400 2.9GHz,Компьютерын эд анги > CPU,CPU,430000,MNT,Intel,https://utech.mn/product/intel-core-i5-10400-2-9ghz,,Out of stock,2026-12-08,seed
+Hitech,6321f0d5-8dde-472d-bf39-96e3e0cb43b1,Intel Core i3-12100F Desktop Processor No Box,CPU,CPU,300000,MNT,Intel,https://www.hitech.mn/product/6321f0d5-8dde-472d-bf39-96e3e0cb43b1,,In stock,2026-12-08,seed
+Hitech,,Colorful GeForce RTX 5060 Dual 8GB,Graphic card,GPU,2000000,MNT,Colorful,https://www.hitech.mn/,,In stock,2026-12-08,seed
+Hitech,,XFX Swift Radeon RX 9060 XT 16GB,Graphic card,GPU,2200000,MNT,XFX,https://www.hitech.mn/,,In stock,2026-12-08,seed
+Hitech,,Gigabyte Radeon RX 9060 XT Gaming OC 8GB,Graphic card,GPU,2200000,MNT,Gigabyte,https://www.hitech.mn/,,In stock,2026-12-08,seed
+Hitech,,PNY GeForce RTX 5070 12GB,Graphic card,GPU,4000000,MNT,PNY,https://www.hitech.mn/,,In stock,2026-12-08,seed
+x86,,ASUS Dual GeForce RTX 5050 8GB,Graphic Card,GPU,1150000,MNT,ASUS,https://x86.mn/product-category/graphic-card/,,In stock,2026-12-08,seed
+x86,,ASUS Dual GeForce RTX 5060 8GB,Graphic Card,GPU,1350000,MNT,ASUS,https://x86.mn/product-category/graphic-card/,,In stock,2026-12-08,seed
+x86,,ASUS KO GeForce RTX 3060 V2 12GB OC,Graphic Card,GPU,750000,MNT,ASUS,https://x86.mn/product-category/graphic-card/,,In stock,2026-12-08,seed
+x86,,MSI Vanguard GeForce RTX 5070 12G,Graphic Card,GPU,3650000,MNT,MSI,https://x86.mn/product-category/graphic-card/,,In stock,2026-12-08,seed
+TGNM Systems,,Colorful GeForce RTX 5060 Gaming DUO 8GB,Graphic card,GPU,2000000,MNT,Colorful,https://tgnm.mn/product-category/computeriin-heregsel/graphic-card/,,In stock,2026-12-08,seed
+TGNM Systems,,MONSTER GeForce RTX 3070,Graphic card,GPU,1500000,MNT,Monster,https://tgnm.mn/product-category/computeriin-heregsel/graphic-card/,,In stock,2026-12-08,seed
+TGNM Systems,,MSI GeForce RTX 5070 12G Shadow 2X OC,Graphic card,GPU,4000000,MNT,MSI,https://tgnm.mn/product-category/computeriin-heregsel/graphic-card/,,In stock,2026-12-08,seed
+TGNM Systems,,Colorful GeForce RTX 5080 Ultra W OC,Graphic card,GPU,7600000,MNT,Colorful,https://tgnm.mn/product-category/computeriin-heregsel/graphic-card/,,In stock,2026-12-08,seed
+TGNM Systems,,Emtex GeForce RTX 4060 No Box (used),Graphic card,GPU,1500000,MNT,Emtex,https://tgnm.mn/product-category/computeriin-heregsel/graphic-card/,,In stock,2026-12-08,seed
+UTech,asrock-h610m-hvs-m-2-r2-0,Asrock H610M-HVS/M.2 R2.0,Компьютерын эд анги > Motherboard,Motherboard,220000,MNT,ASRock,https://utech.mn/product/asrock-h610m-hvs-m-2-r2-0,,In stock,2026-12-08,seed
+UTech,asus-mb-prime-h610m-k-argb-d5,Asus MB PRIME H610M-K ARGB D5,Компьютерын эд анги > Motherboard,Motherboard,350000,MNT,ASUS,https://utech.mn/product/asus-mb-prime-h610m-k-argb-d5,,In stock,2026-12-08,seed
+UTech,asus-prime-b650m-k-motherboard,Asus PRIME B650M-K motherboard,Компьютерын эд анги > Motherboard,Motherboard,420000,MNT,ASUS,https://utech.mn/product/asus-prime-b650m-k-motherboard,,In stock,2026-12-08,seed
+UTech,asus-prime-b860m-k,Asus Prime B860M-K,Компьютерын эд анги > Motherboard,Motherboard,450000,MNT,ASUS,https://utech.mn/product/asus-prime-b860m-k,,In stock,2026-12-08,seed
+UTech,asus-prime-z890-p-wifi,Asus Prime Z890-P WIFI,Компьютерын эд анги > Motherboard,Motherboard,850000,MNT,ASUS,https://utech.mn/product/asus-prime-z890-p-wifi,,In stock,2026-12-08,seed
+UTech,asus-pro-b760m-c-csm,Asus Pro B760M-C-CSM,Компьютерын эд анги > Motherboard,Motherboard,390000,MNT,ASUS,https://utech.mn/product/asus-pro-b760m-c-csm,,In stock,2026-12-08,seed
+UTech,asus-rog-strix-b760-g-gaming-wifi-motherboard,ASUS ROG STRIX B760-G GAMING WIFI,Компьютерын эд анги > Motherboard,Motherboard,730000,MNT,ASUS,https://utech.mn/product/asus-rog-strix-b760-g-gaming-wifi-motherboard,,In stock,2026-12-08,seed
+UTech,asus-rog-strix-z890-h-gaming-wifi,Asus ROG STRIX Z890-H GAMING WIFI,Компьютерын эд анги > Motherboard,Motherboard,1450000,MNT,ASUS,https://utech.mn/product/asus-rog-strix-z890-h-gaming-wifi,,In stock,2026-12-08,seed
+UTech,asus-tuf-b850m-plus-motherboard,Asus TUF B850M-Plus motherboard,Компьютерын эд анги > Motherboard,Motherboard,730000,MNT,ASUS,https://utech.mn/product/asus-tuf-b850m-plus-motherboard,,In stock,2026-12-08,seed
+UTech,asus-tuf-gaming-b760m-plus-wifi-ii,Asus TUF Gaming B760M-PLUS WIFI II,Компьютерын эд анги > Motherboard,Motherboard,650000,MNT,ASUS,https://utech.mn/product/asus-tuf-gaming-b760m-plus-wifi-ii,,In stock,2026-12-08,seed
+UTech,msi-pro-h610m-e-ddr4,MSI PRO H610M-E DDR4,Компьютерын эд анги > Motherboard,Motherboard,225000,MNT,MSI,https://utech.mn/product/msi-pro-h610m-e-ddr4,,In stock,2026-12-08,seed
+UTech,rog-crosshair-x870e-hero,ROG CROSSHAIR X870E HERO,Компьютерын эд анги > Motherboard,Motherboard,2500000,MNT,ASUS,https://utech.mn/product/rog-crosshair-x870e-hero,,In stock,2026-12-08,seed
+UTech,asus-b650m-ayw-wifi,Asus B650M-AYW WIFI,Компьютерын эд анги > Motherboard,Motherboard,470000,MNT,ASUS,https://utech.mn/product/asus-b650m-ayw-wifi,,Out of stock,2026-12-08,seed
+UTech,asus-prime-z790-p-d4,Asus Prime Z790-P D4,Компьютерын эд анги > Motherboard,Motherboard,890000,MNT,ASUS,https://utech.mn/product/asus-prime-z790-p-d4,,Out of stock,2026-12-08,seed
+UTech,apacer-ddr4-16gb-3200mhz-ram-2,Apacer DDR4-16GB 3200MHz ram,Компьютерын эд анги > Ram,RAM,400000,MNT,Apacer,https://utech.mn/product/apacer-ddr4-16gb-3200mhz-ram-2,,In stock,2026-11-17,seed
+UTech,apacer-ddr5-16gb-6000hz,Apacer DDR5 16GB 6000Hz,Компьютерын эд анги > Ram,RAM,850000,MNT,Apacer,https://utech.mn/product/apacer-ddr5-16gb-6000hz,,In stock,2026-11-17,seed
+UTech,hyperx-ddr4-8gb,JUHOR 16GB DDR4 ram,Компьютерын эд анги > Ram,RAM,400000,MNT,JUHOR,https://utech.mn/product/hyperx-ddr4-8gb,,In stock,2026-11-17,seed
+UTech,kingston-16gb-pc-ddr5-6000mhz,Kingston 16GB PC DDR5 6000MHz,Компьютерын эд анги > Ram,RAM,1050000,MNT,Kingston,https://utech.mn/product/kingston-16gb-pc-ddr5-6000mhz,,In stock,2026-11-17,seed
+UTech,corsair-vengeance-16gb-ram-ddr5-6000-cmk5x16g1b60c36a2-cn,Corsair VENGEANCE 16GB DDR5 6000MHz ram,Компьютерын эд анги > Ram,RAM,350000,MNT,Corsair,https://utech.mn/product/corsair-vengeance-16gb-ram-ddr5-6000-cmk5x16g1b60c36a2-cn,,Out of stock,2026-11-17,seed
+UTech,corsair-vengeance-32gb-ram-ddr5-6000-cmk5x32g2b60c38a2-cn,Corsair VENGEANCE 32GB DDR5 6000MHz ram,Компьютерын эд анги > Ram,RAM,1200000,MNT,Corsair,https://utech.mn/product/corsair-vengeance-32gb-ram-ddr5-6000-cmk5x32g2b60c38a2-cn,,Out of stock,2026-11-17,seed
+UTech,corsair-ddr4-16gb-rgb-3200ghz-2,Corsair Vengeance DDR4 16GB RGB 3200Ghz ram,Компьютерын эд анги > Ram,RAM,290000,MNT,Corsair,https://utech.mn/product/corsair-ddr4-16gb-rgb-3200ghz-2,,Out of stock,2026-11-17,seed
+UTech,lexar-rgb-ddr5-16gb-6400xmp-oc,Lexar RGB DDR5-16GB 6400XMP OC,Компьютерын эд анги > Ram,RAM,550000,MNT,Lexar,https://utech.mn/product/lexar-rgb-ddr5-16gb-6400xmp-oc,,Out of stock,2026-11-17,seed
+UTech,apacer-256g-2-5-ssd,Apacer 256GB 2.5″ SSD,Компьютерын эд анги > Storage,SSD,190000,MNT,Apacer,https://utech.mn/product/apacer-256g-2-5-ssd,,In stock,2026-12-08,seed
+UTech,apacer-512gb-nvme,Apacer 512GB NVMe,Компьютерын эд анги > Storage,SSD,340000,MNT,Apacer,https://utech.mn/product/apacer-512gb-nvme,,In stock,2026-12-08,seed
+UTech,silicon-power-sp-m-2-2280-pcie-ssdud902tb,"Silicon Power M.2 2280 PCIe SSD,UD90,2TB",Компьютерын эд анги > Storage,SSD,490000,MNT,Silicon Power,https://utech.mn/product/silicon-power-sp-m-2-2280-pcie-ssdud902tb,,In stock,2026-12-08,seed
+UTech,silicon-power-sp-m-2-2280-pcie-ssdud904tb,"Silicon Power M.2 2280 PCIe SSD,UD90,4TB",Компьютерын эд анги > Storage,SSD,1600000,MNT,Silicon Power,https://utech.mn/product/silicon-power-sp-m-2-2280-pcie-ssdud904tb,,In stock,2026-12-08,seed
+UTech,sp-m2-pcie-xs70-4tb,SP M2 PCIE XS70 4TB,Компьютерын эд анги > Storage,SSD,2000000,MNT,Silicon Power,https://utech.mn/product/sp-m2-pcie-xs70-4tb,,In stock,2026-12-08,seed
+UTech,hiksemi-future-eco-1tb-nvme-pcie-gen4x4-m-2-2280-internal-ssd,Hiksemi Future Eco 1TB NVMe PCIe Gen4x4 M.2 2280 Internal SSD,Компьютерын эд анги > Storage,SSD,450000,MNT,Hiksemi,https://utech.mn/product/hiksemi-future-eco-1tb-nvme-pcie-gen4x4-m-2-2280-internal-ssd,,Out of stock,2026-12-08,seed
+UTech,samsung-2tb-990-pro-m-2-ssd,Samsung 2TB 990 PRO M.2 SSD,Компьютерын эд анги > Storage,SSD,690000,MNT,Samsung,https://utech.mn/product/samsung-2tb-990-pro-m-2-ssd,,Out of stock,2026-12-08,seed
+UTech,samsung-evo-990-plus-ssd-1tb,Samsung EVO 990 PLUS SSD 1TB,Компьютерын эд анги > Storage,SSD,400000,MNT,Samsung,https://utech.mn/product/samsung-evo-990-plus-ssd-1tb,,Out of stock,2026-12-08,seed
+UTech,seagate-st4000dm004,Seagate ST4000DM004,Компьютерын эд анги > Storage,HDD,250000,MNT,Seagate,https://utech.mn/product/seagate-st4000dm004,,In stock,2026-12-08,seed
+UTech,surveillance-st2000vx008,Surveillance ST2000VX008,Компьютерын эд анги > Storage,HDD,260000,MNT,Unknown,https://utech.mn/product/surveillance-st2000vx008,,In stock,2026-12-08,seed
+UTech,surveillance-st4000vx007,Surveillance ST4000VX007,Компьютерын эд анги > Storage,HDD,350000,MNT,Unknown,https://utech.mn/product/surveillance-st4000vx007,,In stock,2026-12-08,seed
+UTech,cooler-master-b360-masterliquid-argbv,Cooler Master B360 MasterLiquid ARGB,Компьютерын эд анги > Cooler,Liquid Cooling,170000,MNT,Cooler Master,https://utech.mn/product/cooler-master-b360-masterliquid-argbv,,In stock,2026-12-01,seed
+UTech,deepcool-mystique-360-wh,Deepcool Mystique 360 WH,Компьютерын эд анги > Cooler,Liquid Cooling,525000,MNT,Deepcool,https://utech.mn/product/deepcool-mystique-360-wh,,In stock,2026-12-01,seed
+UTech,thermaltake-360-cooler,Thermaltake 360 cooler,Компьютерын эд анги > Cooler,Liquid Cooling,160000,MNT,Thermaltake,https://utech.mn/product/thermaltake-360-cooler,,In stock,2026-12-01,seed
+UTech,deep-cooler-240-argb,Deep cooler 240 ARGB,Компьютерын эд анги > Cooler,Liquid Cooling,160000,MNT,Deepcool,https://utech.mn/product/deep-cooler-240-argb,,Out of stock,2026-12-01,seed
+UTech,jonsbo-cr1400-argb-white-2,JONSBO CR1400 ARGB white,Компьютерын эд анги > Cooler,CPU Cooler,60000,MNT,JONSBO,https://utech.mn/product/jonsbo-cr1400-argb-white-2,,In stock,2026-12-01,seed
+UTech,thermaltake-a600-pro,Thermaltake A600 Pro,Компьютерын эд анги > Cooler,CPU Cooler,90000,MNT,Thermaltake,https://utech.mn/product/thermaltake-a600-pro,,In stock,2026-12-01,seed
+UTech,cooler-master-t400k-intel,Cooler Master T400K Intel,Компьютерын эд анги > Cooler,CPU Cooler,45000,MNT,Cooler Master,https://utech.mn/product/cooler-master-t400k-intel,,In stock,2026-12-01,seed
+UTech,case-cooler-great-wall-rgb,Case Cooler Great Wall RGB,Компьютерын эд анги > Cooler,Case Fan,60000,MNT,Unknown,https://utech.mn/product/case-cooler-great-wall-rgb,,In stock,2026-12-01,seed
+UTech,corsair-rm1000e-block,Corsair RM1000E block,Компьютерын эд анги > PSU,Power Supply,550000,MNT,Corsair,https://utech.mn/product/corsair-rm1000e-block,,In stock,2026-12-08,seed
+UTech,thermaltake-650w,Thermaltake 650W,Компьютерын эд анги > PSU,Power Supply,140000,MNT,Thermaltake,https://utech.mn/product/thermaltake-650w,,In stock,2026-12-08,seed
+UTech,thermaltake-750w,Thermaltake 750W,Компьютерын эд анги > PSU,Power Supply,160000,MNT,Thermaltake,https://utech.mn/product/thermaltake-750w,,In stock,2026-12-08,seed
+UTech,wenke-500w-power,Wenke 500W power,Компьютерын эд анги > PSU,Power Supply,55000,MNT,Wenke,https://utech.mn/product/wenke-500w-power,,In stock,2026-12-08,seed
+UTech,coolermaster-mwe-gold-850w,Cooler Master MWE Gold 850W,Компьютерын эд анги > PSU,Power Supply,330000,MNT,Cooler Master,https://utech.mn/product/coolermaster-mwe-gold-850w,,Out of stock,2026-12-08,seed
+UTech,asus-a21-black-white-case,Asus A21 black/white case,Компьютерын эд анги > Case,PC Case,190000,MNT,ASUS,https://utech.mn/product/asus-a21-black-white-case,,In stock,2026-12-08,seed
+UTech,asus-proart-pa401-wood-edition-case-black-white,Asus ProArt PA401 Wood Edition case black/white,Компьютерын эд анги > Case,PC Case,360000,MNT,ASUS,https://utech.mn/product/asus-proart-pa401-wood-edition-case-black-white,,In stock,2026-12-08,seed
+UTech,asus-rog-strix-helios-gx601-case-white-edition-2,ASUS ROG Strix Helios GX601 Case White Edition,Компьютерын эд анги > Case,PC Case,1100000,MNT,ASUS,https://utech.mn/product/asus-rog-strix-helios-gx601-case-white-edition-2,,In stock,2026-12-08,seed
+UTech,cooler-master-td500-computer-case,Cooler master TD500 case,Компьютерын эд анги > Case,PC Case,230000,MNT,Cooler Master,https://utech.mn/product/cooler-master-td500-computer-case,,In stock,2026-12-08,seed
+UTech,msi-mag-pano-131l-pz-case,MSI MAG PANO 131L PZ CASE,Компьютерын эд анги > Case,PC Case,170000,MNT,MSI,https://utech.mn/product/msi-mag-pano-131l-pz-case,,In stock,2026-12-08,seed
+UTech,msi-mag-pano-131l-pz-case-white,MSI MAG PANO 131L PZ CASE WHITE,Компьютерын эд анги > Case,PC Case,180000,MNT,MSI,https://utech.mn/product/msi-mag-pano-131l-pz-case-white,,In stock,2026-12-08,seed
+UTech,msi-mpg-vixta-300l-case,MSI MPG VIXTA 300L Case,Компьютерын эд анги > Case,PC Case,240000,MNT,MSI,https://utech.mn/product/msi-mpg-vixta-300l-case,,In stock,2026-12-08,seed
+UTech,phanteks-eclipse-g400a-black-white-4fanscase,Phanteks Eclipse G400A Black/white (4*Fans)Case,Компьютерын эд анги > Case,PC Case,250000,MNT,Phanteks,https://utech.mn/product/phanteks-eclipse-g400a-black-white-4fanscase,,In stock,2026-12-08,seed
+UTech,power-train-case-black-x200,Power train case black x200,Компьютерын эд анги > Case,PC Case,150000,MNT,Power Train,https://utech.mn/product/power-train-case-black-x200,,Out of stock,2026-12-08,seed
+UTech,1201129,Asus Rog Strix 380Hz XG259QNS gaming monitor 25″,Дэлгэц > Gaming дэлгэц,Monitor,1350000,MNT,ASUS,https://utech.mn/product/1201129,,In stock,2026-12-08,seed
+UTech,asus-tuf-gaming-vg259qmrl5a,Asus TUF Gaming VG259QMRL5A,Дэлгэц > Gaming дэлгэц,Monitor,530000,MNT,ASUS,https://utech.mn/product/asus-tuf-gaming-vg259qmrl5a,,In stock,2026-12-08,seed
+UTech,asus-tuf-vg27vqm-27-curved-gaming-monitor,"Asus TUF VG27VQM, 27″ curved gaming monitor",Дэлгэц > Gaming дэлгэц,Monitor,650000,MNT,ASUS,https://utech.mn/product/asus-tuf-vg27vqm-27-curved-gaming-monitor,,In stock,2026-12-08,seed
+UTech,asus-vg27aql5a-w,Asus VG27AQL5A-W QHD 27″ 210Hz Gaming дэлгэц,Дэлгэц > Gaming дэлгэц,Monitor,700000,MNT,ASUS,https://utech.mn/product/asus-vg27aql5a-w,,In stock,2026-12-08,seed
+UTech,asus-vg34vql3a-34-inch-2k-250hz,Asus VG34VQL3A 34 inch 2K 250HZ,Дэлгэц > Gaming дэлгэц,Monitor,950000,MNT,ASUS,https://utech.mn/product/asus-vg34vql3a-34-inch-2k-250hz,,In stock,2026-12-08,seed
+UTech,msi-mag-255f-x24-24-5-inch-240hz-ips,MSI MAG 255F X24 24.5 inch 240Hz IPS,Дэлгэц > Gaming дэлгэц,Monitor,350000,MNT,MSI,https://utech.mn/product/msi-mag-255f-x24-24-5-inch-240hz-ips,,In stock,2026-12-08,seed
+UTech,msi-mag-276qe27-27-inch-2k-wqhd-275hz-ips-monitor,MSI Mag 276QE27-27 inch (2k WQHD 275Hz ips) monitor,Дэлгэц > Gaming дэлгэц,Monitor,500000,MNT,MSI,https://utech.mn/product/msi-mag-276qe27-27-inch-2k-wqhd-275hz-ips-monitor,,In stock,2026-12-08,seed
+UTech,zowie-xl2586x-600hz-dyac-24-inch-low-blue-light-e-sports-monitor,ZOWIE XL2586X+ 600Hz DyAc 24 inch Low Blue Light e-Sports Monitor,Дэлгэц > Gaming дэлгэц,Monitor,4250000,MNT,ZOWIE,https://utech.mn/product/zowie-xl2586x-600hz-dyac-24-inch-low-blue-light-e-sports-monitor,,In stock,2026-12-08,seed
+UTech,atk-a87-pro-wireless-mechanical-keyboard-white,ATK A87 Pro Wireless Mechanical Keyboard/White/,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,180000,MNT,ATK,https://utech.mn/product/atk-a87-pro-wireless-mechanical-keyboard-white,,Unknown,2026-12-08,seed
+UTech,attack-shark-k75rgb-keyboard,Attack Shark K75RGB keyboard,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,145000,MNT,Attack Shark,https://utech.mn/product/attack-shark-k75rgb-keyboard,,Unknown,2026-12-08,seed
+UTech,attack-shark-x87-keyboard,Attack Shark X87 keyboard,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,135000,MNT,Attack Shark,https://utech.mn/product/attack-shark-x87-keyboard,,Unknown,2026-12-08,seed
+UTech,attack-shark-x98-pro-keyboard,Attack Shark X98 Pro keyboard,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,185000,MNT,Attack Shark,https://utech.mn/product/attack-shark-x98-pro-keyboard,,Unknown,2026-12-08,seed
+UTech,hyperx-alloy-rise-gaming-keyboard,HyperX Alloy Rise Gaming Keyboard,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,490000,MNT,HyperX,https://utech.mn/product/hyperx-alloy-rise-gaming-keyboard,,Unknown,2026-12-08,seed
+UTech,logitech-g913-tkl-keyboard,Logitech G913 TKL keyboard,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,360000,MNT,Logitech,https://utech.mn/product/logitech-g913-tkl-keyboard,,Unknown,2026-12-08,seed
+UTech,dell-multimedia-keyboard-kb216,Dell multimedia keyboard-KB216,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,25000,MNT,Dell,https://utech.mn/product/dell-multimedia-keyboard-kb216,,Unknown,2026-12-08,seed
+UTech,logitech-multi-device-k480,Logitech multi-device K480,Компьютерийн дагалдах хэрэгсэл > Keyboard,Keyboard,100000,MNT,Logitech,https://utech.mn/product/logitech-multi-device-k480,,Unknown,2026-12-08,seed
+UTech,logitech-g-pro-x-superlight-2,Logitech G Pro X Superlight 2,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,440000,MNT,Logitech,https://utech.mn/product/logitech-g-pro-x-superlight-2,,In stock,2026-12-08,seed
+UTech,logitech-g102-mouse,Logitech G102 mouse,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,60000,MNT,Logitech,https://utech.mn/product/logitech-g102-mouse,,In stock,2026-12-08,seed
+UTech,logitech-g502x-mouse,Logitech G502X mouse,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,210000,MNT,Logitech,https://utech.mn/product/logitech-g502x-mouse,,In stock,2026-12-08,seed
+UTech,logitech-mx-master-3s-wireless-mouse,Logitech MX master 3s wireless mouse,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,320000,MNT,Logitech,https://utech.mn/product/logitech-mx-master-3s-wireless-mouse,,In stock,2026-12-08,seed
+UTech,hyperx-haste-2-gaming-mouseultra-lightweight,HyperX haste 2 gaming mouse ultra lightweight,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,160000,MNT,HyperX,https://utech.mn/product/hyperx-haste-2-gaming-mouseultra-lightweight,,In stock,2026-12-08,seed
+UTech,razer-deathadder-v2x,Razer Deathadder V2X,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,170000,MNT,Razer,https://utech.mn/product/razer-deathadder-v2x,,In stock,2026-12-08,seed
+UTech,steelseries-rival-3-wireless,Steelseries Rival 3 wireless,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,180000,MNT,Steelseries,https://utech.mn/product/steelseries-rival-3-wireless,,In stock,2026-12-08,seed
+UTech,attack-shark-x6-gaming-mouse,ATTACK SHARK X6 gaming mouse,Компьютерийн дагалдах хэрэгсэл > Mouse,Mouse,130000,MNT,Attack Shark,https://utech.mn/product/attack-shark-x6-gaming-mouse,,In stock,2026-12-08,seed
+UTech,attack-shark-l90-rgb-wireless-gaming-headset,ATTACK SHARK L90 RGB / Wireless Gaming Headset/,Компьютерийн дагалдах хэрэгсэл > Headset,Headset,110000,MNT,Attack Shark,https://utech.mn/product/attack-shark-l90-rgb-wireless-gaming-headset,,Unknown,2026-12-08,seed
+UTech,hyperx-cloud-3-wireless-red,HyperX Cloud 3 wireless red,Компьютерийн дагалдах хэрэгсэл > Headset,Headset,480000,MNT,HyperX,https://utech.mn/product/hyperx-cloud-3-wireless-red,,Unknown,2026-12-08,seed
+UTech,hyperx-cloud-ii-gaming-headset,HyperX Cloud II gaming headset,Компьютерийн дагалдах хэрэгсэл > Headset,Headset,248000,MNT,HyperX,https://utech.mn/product/hyperx-cloud-ii-gaming-headset,,Unknown,2026-12-08,seed
+UTech,logitech-h390-usb-computer-headset,Logitech H390 USB Computer Headset,Компьютерийн дагалдах хэрэгсэл > Headset,Headset,80000,MNT,Logitech,https://utech.mn/product/logitech-h390-usb-computer-headset,,Unknown,2026-12-08,seed
+UTech,edifier-sound-multimedia-computer-speaker-subwoofer-home-theater-r201t08,Edifier Sound multimedia computer speaker subwoofer home theater R201T08,Компьютерийн дагалдах хэрэгсэл > Speaker,Speaker,103000,MNT,Edifier,https://utech.mn/product/edifier-sound-multimedia-computer-speaker-subwoofer-home-theater-r201t08,,In stock,2026-12-08,seed
+UTech,hp-2101-speaker,HP 2101 speaker,Компьютерийн дагалдах хэрэгсэл > Speaker,Speaker,45000,MNT,HP,https://utech.mn/product/hp-2101-speaker,,In stock,2026-12-08,seed
+UTech,kisonli-x17-pc-mini-usb-speaker,Kisonli X17 PC Mini usb speaker,Компьютерийн дагалдах хэрэгсэл > Speaker,Speaker,25000,MNT,Kisonli,https://utech.mn/product/kisonli-x17-pc-mini-usb-speaker,,In stock,2026-12-08,seed
+UTech,soontran-ss1-08-speaker,Soontran SS1-08 speaker,Компьютерийн дагалдах хэрэгсэл > Speaker,Speaker,390000,MNT,Soontran,https://utech.mn/product/soontran-ss1-08-speaker,,In stock,2026-12-08,seed
